@@ -1,0 +1,7 @@
+{
+  "name": "Staff Dashboard",
+  "start_url": "/staff/",
+  "scope": "/staff/",
+  "display": "standalone",
+  "icons": []
+}

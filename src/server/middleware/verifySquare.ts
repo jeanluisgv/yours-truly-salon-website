@@ -1,0 +1,1 @@
+// Checks Square webhook signatures

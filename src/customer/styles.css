@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Brand tokens. Placeholder palette; final colours and fonts come in Phase 1. */
+@theme {
+  --color-brand-50: #fdf2f4;
+  --color-brand-100: #fbe4e8;
+  --color-brand-600: #b03a5b;
+  --color-brand-700: #922c49;
+  --color-ink: #1f1a1c;
+  --color-cream: #faf6f2;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+}

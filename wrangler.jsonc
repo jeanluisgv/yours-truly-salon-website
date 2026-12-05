@@ -1,0 +1,21 @@
+// Worker config. Phase 0: static assets + a small Hono Worker.
+// Later phases add D1 (DB), R2 (BUCKET), cron schedules and the staff hostname.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "business-site",
+  "main": "./src/server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "assets": {
+    "binding": "ASSETS",
+    // Unknown paths serve index.html so React Router can handle them.
+    "not_found_handling": "single-page-application",
+    // API paths always reach the Worker first; everything else is served as a static file.
+    "run_worker_first": ["/api/*"]
+  }
+  // Uncomment once the domain is on Cloudflare (replace with the real domain):
+  // "routes": [
+  //   { "pattern": "yourbusiness.com", "custom_domain": true },
+  //   { "pattern": "www.yourbusiness.com", "custom_domain": true }
+  // ]
+}

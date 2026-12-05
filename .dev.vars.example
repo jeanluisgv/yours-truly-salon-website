@@ -1,20 +1,8 @@
 # Template for local secrets. Copy to .dev.vars and fill in values; .dev.vars is never committed.
 # In production, set each one with: wrangler secret put <NAME>
-
-TWILIO_ACCOUNT_SID=
-TWILIO_AUTH_TOKEN=
-TWILIO_NUMBER=
-SQUARE_ACCESS_TOKEN=
-SQUARE_LOCATION_ID=
-SQUARE_WEBHOOK_SIGNATURE_KEY=
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
-GOOGLE_REFRESH_TOKEN=
-RESEND_API_KEY=
-VAPID_PUBLIC_KEY=
-VAPID_PRIVATE_KEY=
-TURNSTILE_SECRET=
-CUSTOMER_AUTH_SECRET=
-STAFF_AUTH_SECRET=
-# Call-forward target for incoming calls
-BUSINESS_PHONE=
+#
+# Only list keys the code uses today: Cloudflare's deploy setup asks for a value
+# for every key in this file. Add keys here as each phase starts using them
+# (see "Bindings and secrets" in README.md for the full list).
+#
+# Phase 0: no secrets needed.
